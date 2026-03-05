@@ -1,0 +1,17 @@
+[project]
+name = "telegram-sample-app"
+version = "0.1.0"
+description = "Minimal webhook based telegram app with FastAPI and python-telegram-bot"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.135.0",
+    "python-telegram-bot>=22.6",
+]
+
+[dependency-groups]
+dev = [
+    "pyngrok>=7.5.0",
+    "python-dotenv>=1.2.2",
+    "uvicorn>=0.41.0",
+]
